@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name='my_package_name',
+    name='py_package_sample',
     version='0.1.0',
     packages=find_packages(),
     install_requires=[
