@@ -1,0 +1,26 @@
+# Processador PDF Avançado - Dependências
+# Autor: Hailton David Lemos
+# Versão: 2.0
+
+# Processamento de imagem
+opencv-python>=4.5.0
+Pillow>=8.0.0
+numpy>=1.21.0
+
+# OCR e processamento de texto
+pytesseract>=0.3.8
+
+# Manipulação de PDF
+PyMuPDF>=1.20.0
+
+# IA e processamento de linguagem natural
+google-generativeai>=0.3.0
+
+# Utilitários
+python-dotenv>=0.19.0
+
+# Desenvolvimento e testes (opcional)
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.9.0
+# mypy>=0.910
